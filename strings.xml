@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">May dajet</string>
+    <string-array name="dijelovi_programa">
+        <item>Početak</item>
+        <item>Unos podataka</item>
+        <item>Rezultat</item>
+    </string-array>
+
+</resources>
