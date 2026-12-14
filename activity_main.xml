@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textViewPozdrav"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dobrodošli! Unesite podatke za dijetu."
+        android:textSize="18sp"
+        android:paddingBottom="10dp" />
+
+    <TextView
+        android:id="@+id/textViewUpute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unesite datum rođenja (dd.mm.gggg) i kilažu (kg). Odaberite način prehrane i dio programa."
+        android:paddingBottom="10dp" />
+
+    <EditText
+        android:id="@+id/editTextDatum"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Datum rođenja (dd.mm.gggg)"
+        android:inputType="date"
+        android:paddingBottom="10dp" />
+
+    <EditText
+        android:id="@+id/editTextKilaza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kilaža (kg)"
+        android:inputType="numberDecimal"
+        android:paddingBottom="10dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupPrehrana"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="10dp">
+
+        <RadioButton
+            android:id="@+id/radioSvejed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Svejed" />
+
+        <RadioButton
+            android:id="@+id/radioVegetarijanac"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vegetarijanac" />
+
+        <RadioButton
+            android:id="@+id/radioVegan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vegan" />
+
+        <RadioButton
+            android:id="@+id/radioPescetarijanac"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pescetarijanac" />
+
+    </RadioGroup>
+
+    <Spinner
+        android:id="@+id/spinnerDioPrograma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/dijelovi_programa"
+        android:paddingBottom="10dp" />
+
+    <Button
+        android:id="@+id/buttonPokreni"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Izračunaj dijetu" />
+
+    <TextView
+        android:id="@+id/textViewRezultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="16sp"
+        android:paddingTop="20dp" />
+
+    <ImageView
+        android:id="@+id/imageViewDijeta"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:contentDescription="Slika dijete"
+        android:scaleType="centerCrop"
+        android:paddingTop="10dp" />
+
+</LinearLayout>
